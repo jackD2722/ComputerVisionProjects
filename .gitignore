@@ -1,0 +1,33 @@
+# macOS system files
+.DS_Store
+
+# Python virtual environments
+venv/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YOLOv8 model files and weights
+*.pt
+
+# YOLOv8 runs directory (training logs, outputs, etc.)
+runs/
+
+# Dataset directories
+SinkItems.v2i.yolov8/
+
+# Test image directories
+TestImages/
+
+# Temporary or output files
+annotated_image.jpg
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Miscellaneous
+*.log
+*.tmp
