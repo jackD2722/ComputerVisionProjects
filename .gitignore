@@ -10,7 +10,7 @@ __pycache__/
 *$py.class
 
 # YOLOv8 model files and weights
-*.pt
+*.pt !yolov8n-seg.pt
 
 # YOLOv8 runs directory (training logs, outputs, etc.)
 runs/
